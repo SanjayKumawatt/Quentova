@@ -28,10 +28,7 @@ const Header = () => {
   // Themes List (From your new screenshot)
   const themesList = [
     { name: "Enigma Pro", path: "/themes/enigma-pro" },
-    // { name: "Guardian Premium", path: "/themes/guardian-premium" },
-    // { name: "Digicrew Premium", path: "/themes/digicrew-premium" },
-    // { name: "Creative Premium", path: "/themes/creative-premium" },
-    // { name: "Corporal Premium", path: "/themes/corporal-premium" },
+    
   ];
 
   // Navigation Config (Ab dropdownItems prop ka use kar rahe hain)
