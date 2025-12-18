@@ -44,12 +44,12 @@ const Footer = () => {
                                     Our Services
                                 </Link>
                             </li>
-                            <li>
+                            {/* <li>
                                 <Link to="/themes" className="text-gray-400 hover:text-cyan-400 transition-colors flex items-center gap-2 group">
                                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity"></span>
                                     Premium Themes
                                 </Link>
-                            </li>
+                            </li> */}
                             <li>
                                 <Link to="/contact" className="text-gray-400 hover:text-cyan-400 transition-colors flex items-center gap-2 group">
                                     <span className="w-1.5 h-1.5 rounded-full bg-cyan-500 opacity-0 group-hover:opacity-100 transition-opacity"></span>

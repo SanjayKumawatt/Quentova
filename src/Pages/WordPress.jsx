@@ -33,7 +33,7 @@ const WordPress = () => {
             </span>
           </h1>
           <p className="text-blue-100 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            We don't just install themes. We engineer high-performance, secure, and scalable WordPress solutions that give you full control over your content.
+            We engineer high-performance, secure, and scalable WordPress solutions that give you full control over your content.
           </p>
         </div>
       </div>
@@ -111,16 +111,6 @@ const WordPress = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             
-            {/* Service 1 */}
-            <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
-              <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6 text-blue-900">
-                <Layout className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Custom Theme Development</h3>
-              <p className="text-gray-500 text-sm leading-relaxed">
-                We don't just buy a template and change the logo. We code pixel-perfect, lightweight themes from scratch that match your unique brand identity.
-              </p>
-            </div>
 
             {/* Service 2 */}
             <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-lg transition-all border border-gray-100 group">
@@ -197,12 +187,7 @@ const WordPress = () => {
             >
               Start Your Project <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link 
-              to="/themes" 
-              className="px-8 py-4 bg-white text-blue-900 border border-blue-200 font-bold rounded-lg hover:border-blue-900 transition-all"
-            >
-              Check Our Themes
-            </Link>
+            
           </div>
         </div>
       </section>

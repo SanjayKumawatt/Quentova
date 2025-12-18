@@ -46,7 +46,7 @@ const Services = () => {
     {
       id: 5,
       title: "WordPress Development",
-      description: "Custom themes and plugins for businesses that need a flexible, easy-to-manage content management system.",
+      description: "Custom  plugins for businesses that need a flexible, easy-to-manage content management system.",
       icon: <LayoutTemplate className="w-8 h-8" />,
       path: "/services/wordpress"
     },
